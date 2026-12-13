@@ -49,6 +49,7 @@ _Higher Secondary: Science_ `04/2020`
 _School Leaving Certificate (SLC)_ `04/2016`  
 
 ### CERTIFICATIONS
+- MHL Certified Android Penetration Tester (CAPT), Mobile Hacking Lab - ID: 3e7b49ee-c4a0-4545-aa9b-5fc0611c0d1a (Dec 2026) [Verify ▶](https://credsverse.com/credentials/3e7b49ee-c4a0-4545-aa9b-5fc0611c0d1a?preview=1)  
 - Certified LLM Security Expert (CLLMSE) - ID: 2d6ec2d1e62e7212
 - Certified AppSec Practitioner (CAP) - ID: 7021413  
 - Certified Network Security Practitioner (CNSP) - ID: 9721197  
